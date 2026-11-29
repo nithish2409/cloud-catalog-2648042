@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Enterprise Cloud Service Catalog</title>
+  <style>
+    * { box-sizing: border-box }
+    body { margin: 0; min-height: 100vh; display: grid; align-items: center; background: #eef3ed; color: #173d32; font-family: Inter, Arial, sans-serif }
+    main { width: min(960px, 90%); margin: 3rem auto; border-top: 5px solid #237453 }
+    h1 { font-family: Georgia, serif; font-weight: 400; font-size: clamp(3rem, 7vw, 6rem); line-height: 1; max-width: 15ch; letter-spacing: -.05em; margin: .6em 0 }
+    dl, nav { display: flex; gap: 2rem; flex-wrap: wrap }
+    dl { margin: 0 0 3rem }
+    dt, code { font: .85rem monospace; color: #426556 }
+    dd { margin: .4rem 0; font-size: 1.4rem }
+    nav { gap: 1rem }
+    a { flex: 1 1 240px; padding: 1.6rem; border: 1px solid #adc3b6; background: white; text-decoration: none; color: inherit; font-size: 1.4rem }
+    a:hover, a:focus-visible { border-color: #237453; background: #dff2db }
+    code { display: block; margin-top: 1rem }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Enterprise Cloud Service Catalog</h1>
+    <dl><div><dt>Student name</dt><dd>Nithish R</dd></div><div><dt>Roll number</dt><dd>2648042</dd></div></dl>
+    <nav aria-label="Catalog endpoints">
+      <a href="/api/services">Browse services &rarr;<code>GET /api/services</code></a>
+      <a href="/api/status">Check system status &rarr;<code>GET /api/status</code></a>
+    </nav>
+  </main>
+</body>
+</html>
