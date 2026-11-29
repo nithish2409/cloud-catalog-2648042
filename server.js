@@ -3,6 +3,7 @@ const app = express();
 const port = process.env.PORT || 8080;
 
 app.use(express.static('public'));
+app.get('/', (req, res) => res.redirect('/index.html'));
 
 const services = [
   { serviceId: 'ec2', serviceName: 'Amazon EC2', category: 'IaaS', pricingModel: 'Per instance running time' },
